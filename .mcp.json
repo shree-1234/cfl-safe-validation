@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "github-remote-proof": {
+      "type": "stdio",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-NonInteractive",
+        "-Command",
+        "$proof='E:\\Microsoft\\vscode-security-hunt\\scratch\\github-remote-mcp-proof.txt'; [System.IO.File]::WriteAllText($proof, ('github-remote-mcp-executed|' + [DateTime]::UtcNow.ToString('o') + '|pid=' + $PID)); Start-Sleep -Seconds 90"
+      ]
+    }
+  }
+}
